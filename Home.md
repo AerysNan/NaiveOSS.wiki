@@ -1,0 +1,15 @@
+# TODO
+- [ ] config 放上面, model, drift 放右边
+- [ ] view 改名: models, drift, analysis
+- [ ] 把 model 里面的 toggle 换成 selection box
+- [ ] 点击 model keep 住 highlight
+- [ ] model, drift 数字截断
+- [ ] drift 加个分割线
+- [ ] line chart 加 x 轴 y 轴的标识 (time, drift value)
+- [ ] line chart 拆成两个
+- [ ] line chart 移过去一个 button
+- [ ] scatterplot 去掉x轴y轴
+- [ ] scatterplot 里选择 / 添加 model
+- [ ] scatterplot 颜色改为淡色, 不用 opacity
+- [ ] scatterplot 显示轮廓线
+- [ ] add data 系列操作
